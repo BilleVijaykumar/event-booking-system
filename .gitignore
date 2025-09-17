@@ -1,5 +1,13 @@
 # Node modules
 frontend/node_modules/
-backend/__pycache__/
-*.pyc
+backend/node_modules/
+
+# Logs
+*.log
+
+# Environment variables
 .env
+
+# Build outputs
+frontend/.next/
+frontend/out/
